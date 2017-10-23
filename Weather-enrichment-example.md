@@ -14,8 +14,8 @@ The folder contents are:
 ## Enrichment data
 Weather API can obtain both actual true weather at a given time in the past as well as the weather forecast produced at that time. The example adds three weather featuers:
 * temperature (short name: 2t, measured 2 m from the ground)
-* total precipitation (short name: tp)
 * total could cover (short name: tcc)
+* total precipitation (short name: tp)
 
 For the data point from day _D_ the features are aggregated for several different relative time ranges. Overall 18 values are added:
 * average daily actual weather feature value on day _D_ (3 values)
